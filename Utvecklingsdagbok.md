@@ -1,5 +1,10 @@
 Welcome to the storprojekt20 wiki!
 
+#2020-01-23
+Ordnade ett login-system som ännu inte är bundet till något. Lösenord är krypterade med BCrypt men saknar just nu salt. För att skapa nya användare måste man för tillfället in och peta i databasen, nästa steg blir att kunna göra det inom gränssnittet.
+(om det verkar som lite avklarat var det för att jag hade problem med att få koden att fungera som önskat i minst 1h)
+
+
 # 2020-01-17
 Började projekt och kopierade lite kod från ett annat projekt (som ej fungerar än) för att börja skapa ett login-system. 
 
