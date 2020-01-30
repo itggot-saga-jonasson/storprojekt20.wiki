@@ -1,5 +1,10 @@
 Welcome to the storprojekt20 wiki!
 
+# 2020-01-30
+Ritade upp ett enkelt ER-diagram (hälften av lektionen användes till att försöka förstå relationerna och [draw.io](https://www.draw.io/), och jag tror fortfarande jag inte riktigt förstår dem). Kommer bli mer komplext genom projektet.
+
+Tillät skapandet av nya användare genom gränssnittet och lade till salt till lösenord. För tillfället leder inloggning ingenstans. Det blir nästa steg.
+
 # 2020-01-23
 Ordnade ett login-system som ännu inte är bundet till något. Lösenord är krypterade med BCrypt men saknar just nu salt. För att skapa nya användare måste man för tillfället in och peta i databasen, nästa steg blir att kunna göra det inom gränssnittet.
 
