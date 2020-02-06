@@ -1,5 +1,11 @@
 Welcome to the storprojekt20 wiki!
 
+# 2020-02-06
+Förbättrade loginsystemet så att det leder någonstans. Gjorde så att användare kan se en lista över sitt inventory och lägga till slumpmässiga objekt.
+
+Nästa steg blir att skapa ett "spel", eller kunna ge val till användaren som påverkar vad som händer. Jag skulle också behöva städa upp mitt gränssnitt lite grann...
+
+
 # 2020-01-30
 Ritade upp ett enkelt ER-diagram (hälften av lektionen användes till att försöka förstå relationerna och [draw.io](https://www.draw.io/), och jag tror fortfarande jag inte riktigt förstår dem). Kommer bli mer komplext genom projektet.
 
