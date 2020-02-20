@@ -1,5 +1,8 @@
 Welcome to the storprojekt20 wiki!
 
+# 2020-02-20
+Började på att implementera så att användaren kan ta bort objekt från sitt inventory. Fungerar inte helt perfekt än.
+
 # 2020-02-06
 Förbättrade loginsystemet så att det leder någonstans. Gjorde så att användare kan se en lista över sitt inventory och lägga till slumpmässiga objekt.
 
