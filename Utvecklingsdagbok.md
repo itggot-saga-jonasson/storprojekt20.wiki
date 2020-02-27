@@ -1,5 +1,8 @@
 Welcome to the storprojekt20 wiki!
 
+# 2020-02-27
+Förbättrade tidigare kod så att användaren kan ta bort ett objekt åt gången från sitt inventory (innan tog den bort alla objekt av den sorten). Började på funktioner till story progression och ger användaren möjlighet att göra val och "uppleva" en berättelse. Fungerar inte än pga igenkännandet av id fungerar inte.
+
 # 2020-02-20
 Började på att implementera så att användaren kan ta bort objekt från sitt inventory. Fungerar inte helt perfekt än.
 
