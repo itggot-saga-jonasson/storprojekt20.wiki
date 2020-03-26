@@ -1,5 +1,8 @@
 Welcome to the storprojekt20 wiki!
 
+# 2020-03-26
+Började dela upp kod mellan app.rb (routes, sessions, logik) och model.rb (databasinteraktion, valideringar).
+
 # 2020-02-27
 Fixade igenkännandet av id i story progression så att detta nu fungerar. Städade upp i inventory så att tabellen håller koll på mängden objekt en användare har istället för att räkna dubletter. 
 
