@@ -1,5 +1,8 @@
 Welcome to the storprojekt20 wiki!
 
+# 2020-04-30
+Fick respons och utvecklade projektet efter det. Har än så länge gett admin möjligheten att radera andra användare och börjat utvecklat valideringen av indata i formulär (vad som är ett acceptabelt användarnamn, hur långt ett lösenord minst måste vara, osv).
+
 # 2020-04-16
 Rensade upp det sista i uppdelning mellan app.rb och model.rb. Gjorde det möjligt att få och förlora objekt genom val. Nästa steg blir dokumentation + eventuell addering av fler val och scenarion, bättre säkerhet och buggtestning.
 
