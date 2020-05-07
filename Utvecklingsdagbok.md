@@ -1,5 +1,8 @@
 Welcome to the storprojekt20 wiki!
 
+# 2020-05-07
+Fick hjälp och påbörjade bättre validering och säkerhet för att se till att användare inte ska kunna göra saker de inte får (t.ex ta bort andra användare om de inte är admin). Påbörjade en sida där användare kan redigera sin användare (extra CRUD och REST). Förbättrade några mindre saker såsom ett nytt fält i users-tabellen som håller koll på om en användare är admin eller ej (tidigare jämfördes användares id för att veta om de är admin).
+
 # 2020-04-30
 Fick respons och utvecklade projektet efter det. Har än så länge gett admin möjligheten att radera andra användare och börjat utvecklat valideringen av indata i formulär (vad som är ett acceptabelt användarnamn, hur långt ett lösenord minst måste vara, osv).
 
